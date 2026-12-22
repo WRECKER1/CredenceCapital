@@ -573,7 +573,7 @@ details[open] .faq-icon::after { transform: rotate(0); }
 .brand { gap: 12px; font-size: 21px; font-weight: 600; letter-spacing: -.025em; }
 .logo-mark { width: auto; height: 38px; color: inherit; }
 .logo-img { width: auto; height: 38px; }
-.brand-light { --logo-key: #000; font-size: 22px; }
+.brand-light { font-size: 22px; }
 .brand-light .logo-mark { height: 44px; }
 
 /* Announcement bar */
@@ -634,7 +634,6 @@ a.logo-tile:hover { background: #fff; border-color: var(--blue); }
   .cta { padding-top: 88px; }
   .cta-inner { padding: 48px 20px; }
 }
-.nav-bar { --logo-key: #e9e9e9; }
 .nav-bar .logo-mark, .nav-bar .logo-img { height: 44px; }
 @media (max-width: 640px) { .nav-bar .logo-mark, .nav-bar .logo-img { height: 36px; } }
 
